@@ -1,0 +1,9 @@
+<resources>
+    <color name="primary">#6750A4</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#EADDFF</color>
+    <color name="secondary">#625B71</color>
+    <color name="background">#F7F7FA</color>
+    <color name="incomeGreen">#2E7D32</color>
+    <color name="expenseRed">#C62828</color>
+</resources>

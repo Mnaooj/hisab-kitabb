@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Hisab-Kitab</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="add_income">Add Income</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="save">Save</string>
+    <string name="amount">Amount</string>
+    <string name="note">Note</string>
+    <string name="category">Category</string>
+    <string name="method">Method</string>
+    <string name="type">Type</string>
+    <string name="income_type">INCOME</string>
+    <string name="expense_type">EXPENSE</string>
+    <string name="reports">Reports</string>
+    <string name="set_passcode">Set Passcode</string>
+    <string name="enter_passcode">Enter Passcode</string>
+    <string name="verify">Verify</string>
+    <string name="categories_food">Food</string>
+    <string name="categories_transport">Transport</string>
+    <string name="categories_bills">Bills</string>
+    <string name="categories_shopping">Shopping</string>
+    <string name="categories_other">Other</string>
+</resources>
